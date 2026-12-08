@@ -7,7 +7,7 @@ function announce(message) {
   toastTimer = setTimeout(() => status.classList.remove('visible'), 5500);
 }
 document.querySelector('#save').addEventListener('click', () => {
-  announce('Open the contact file to add me to your contacts.');
+  announce('Open the contact file to save my name and social links. Phone and email are private.');
 });
 document.querySelector('#share-button').addEventListener('click', async () => {
   const url = new URL('.', location.href).href;
